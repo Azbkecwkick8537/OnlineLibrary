@@ -1,0 +1,31 @@
+﻿<Window x:Class="OnlineLibrary.Admin.BookEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование книги" Height="400" Width="400" WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="Название:"/>
+            <TextBox x:Name="TitleBox" Margin="0 0 0 10"/>
+
+            <TextBlock Text="Автор:"/>
+            <TextBox x:Name="AuthorBox" Margin="0 0 0 10"/>
+
+            <TextBlock Text="Описание:"/>
+            <TextBox x:Name="DescriptionBox" Height="60" TextWrapping="Wrap" AcceptsReturn="True" Margin="0 0 0 10"/>
+
+            <TextBlock Text="Подробное описание:"/>
+            <TextBox x:Name="FullDescriptionBox" Height="100" TextWrapping="Wrap" AcceptsReturn="True" Margin="0 0 0 10"/>
+
+            <TextBlock Text="Обложка (путь):"/>
+            <TextBox x:Name="CoverBox" Margin="0 0 0 10"/>
+
+            <TextBlock Text="Файл книги (путь):"/>
+            <TextBox x:Name="FilePathBox" Margin="0 0 0 10"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Сохранить" Width="80" Margin="0 0 10 0" Click="Save_Click"/>
+                <Button Content="Отмена" Width="80" Click="Cancel_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

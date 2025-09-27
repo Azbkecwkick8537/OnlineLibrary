@@ -1,0 +1,21 @@
+﻿<Page x:Class="OnlineLibrary.Pages.BookDetailPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:models="clr-namespace:OnlineLibrary.Models"
+      Title="Карточка книги" Background="#F5F5F5">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20" HorizontalAlignment="Center" Width="600">
+            <TextBlock x:Name="txtTitle" FontSize="28" FontWeight="Bold" Margin="0 0 0 10"/>
+            <Image x:Name="imgCover" Height="300" Stretch="Uniform" Margin="0 0 0 10"/>
+            <TextBlock x:Name="txtAuthor" FontSize="16" FontStyle="Italic" Margin="0 0 0 10"/>
+            <TextBlock x:Name="txtFullDescription" FontSize="16" TextWrapping="Wrap" Margin="0 0 0 20"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0 0 0 20">
+                <Button Content="Начать читать" Width="120" Height="35" Margin="0 0 10 0" Click="StartReading_Click"/>
+                <Button Content="Прочитал" Width="120" Height="35" Margin="0 0 10 0" Click="FinishedReading_Click"/>
+                <Button Content="Скачать" Width="120" Height="35" Click="Download_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
